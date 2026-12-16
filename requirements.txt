@@ -1,0 +1,6 @@
+openai>=1.100.0
+requests>=2.31
+python-dotenv>=1.0
+Pillow>=10
+nbformat>=5.10
+pytest>=8
